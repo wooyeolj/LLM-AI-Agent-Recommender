@@ -1,0 +1,25 @@
+{
+  "benchmark": "reranker on/off",
+  "script": "scripts/bench_reranker.py",
+  "description": "리랭커 ON(현재 운영 방식) vs OFF(벡터 검색 top-5 그대로 사용), OFFLINE_MODE 고정 코퍼스 기준",
+  "n": 65,
+  "repeat_note": "N=5 반복 설정이었으나 결과 집계는 n=65건 기준",
+  "results": {
+    "reranker_on": {
+      "hit_at_5": 0.6692307692307692,
+      "mrr": 0.5765384615384616,
+      "avg_latency_ms": 6377.521775461607
+    },
+    "reranker_off": {
+      "hit_at_5": 0.6615384615384615,
+      "mrr": 0.5755128205128205,
+      "avg_latency_ms": 18.79257829230203
+    }
+  },
+  "diff": {
+    "hit_at_5": "0.662 -> 0.669 (+0.007)",
+    "mrr": "0.576 -> 0.577 (+0.001)",
+    "latency": "18.8ms -> 6377.5ms (x339)"
+  },
+  "note": "정확도 개선은 1%p 미만인데 지연시간은 약 339배 증가 - 비용 대비 효과가 낮다는 결론. 콘솔 출력만 존재, 원본 raw 로그는 보관되지 않음."
+}

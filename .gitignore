@@ -13,3 +13,4 @@ data/pricing_cache.json
 .idea/
 .pytest_cache/
 *.log
+.claude/

@@ -1,0 +1,22 @@
+{
+  "benchmark": "Korean synonym mapping (PIPELINE_KO) on/off",
+  "script": "scripts/bench_korean_mapping.py",
+  "description": "pipeline_tag를 PIPELINE_KO로 한글 동의어 매핑해서 문서 텍스트를 구성(ON, 현재 운영 방식) vs pipeline_tag 영어 원문 그대로 사용(OFF). 순수 코사인 유사도 top-5 (리랭커 미적용)",
+  "n": 45,
+  "excluded_eval_ids": [1, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+  "results": {
+    "ko_mapping_on": {
+      "hit_at_5": 0.6,
+      "mrr": 0.5144444444444444
+    },
+    "ko_mapping_off": {
+      "hit_at_5": 0.4111111111111111,
+      "mrr": 0.30074074074074075
+    }
+  },
+  "diff": {
+    "hit_at_5": "0.411 -> 0.600 (+0.189)",
+    "mrr": "0.301 -> 0.514 (+0.213)"
+  },
+  "note": "첫 실행은 Embedder.get_embeddings()의 512개 캐시 상한 때문에 KeyError로 실패 (코퍼스가 868건으로 증가해 배치가 512 초과); embedder.model.encode()를 직접 호출하도록 우회해서 재실행. 콘솔 출력만 존재, 원본 raw 로그는 보관되지 않음."
+}

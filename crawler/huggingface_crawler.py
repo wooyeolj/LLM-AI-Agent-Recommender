@@ -1,5 +1,6 @@
 # HuggingFace REST API 크롤러 - 초기 DB용
 import logging
+import re
 import httpx
 
 logger = logging.getLogger(__name__)
@@ -7,7 +8,7 @@ logger = logging.getLogger(__name__)
 HF_API_BASE = "https://huggingface.co/api/models"
 HEADERS = {"Accept": "application/json"}
 
-# HF pipeline_tag 태그 - search 보다 품질 높은 검색
+# HF pipeline_tag 태그
 HF_PIPELINE_TAGS = {
     "text-generation", "text-to-image", "image-to-text", "image-to-image",
     "text-to-speech", "text-to-audio", "automatic-speech-recognition",
@@ -16,6 +17,20 @@ HF_PIPELINE_TAGS = {
     "object-detection", "image-classification", "image-segmentation",
     "feature-extraction", "conversational",
 }
+
+# 모델명에서 파라미터 수 추출
+PARAMS_NAME_PATTERN = re.compile(r"(\d+(?:\.\d+)?)\s*[bB](?:illion)?(?![\w])")
+
+
+def extract_max_params_b(model_id: str, item: dict) -> float | None:
+    safetensors_total = item.get("safetensors", {}).get("total")
+    if safetensors_total:
+        return round(safetensors_total / 1_000_000_000, 2)
+
+    match = PARAMS_NAME_PATTERN.search(model_id)
+    if match:
+        return float(match.group(1))
+    return None
 
 
 def parse_item(item: dict) -> dict | None:
@@ -44,6 +59,7 @@ def parse_item(item: dict) -> dict | None:
         "createdAt": item.get("createdAt", ""),
         "cost": "무료 (오픈소스)",
         "source": "hf",
+        "max_params_b": extract_max_params_b(model_id, item),
     }
 
 

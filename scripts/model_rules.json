@@ -1,0 +1,631 @@
+{
+ "2": {
+  "must": {
+   "pipeline_tag": [
+    "text-to-image"
+   ]
+  },
+  "boost": {
+   "cost_free": true
+  }
+ },
+ "4": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "reasoning",
+    "math",
+    "thinking",
+    "r1",
+    "qwq",
+    "o1",
+    "o3",
+    "o4"
+   ]
+  }
+ },
+ "6": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation",
+    "conversational"
+   ],
+   "text_any": [
+    "korean",
+    "한국어",
+    "ko-",
+    "-ko",
+    "exaone",
+    "multilingual"
+   ]
+  },
+  "boost": {
+   "cost_free": true
+  }
+ },
+ "7": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "code",
+    "coder",
+    "coding",
+    "codestral",
+    "starcoder",
+    "codegemma"
+   ]
+  }
+ },
+ "29": {
+  "must_any": [
+   {
+    "pipeline_tag": [
+     "summarization"
+    ]
+   },
+   {
+    "pipeline_tag": [
+     "text-generation"
+    ],
+    "text_any": [
+     "korean",
+     "한국어",
+     "ko-",
+     "-ko",
+     "exaone",
+     "multilingual"
+    ]
+   }
+  ],
+  "boost": {
+   "pipeline_tag": [
+    "summarization"
+   ]
+  }
+ },
+ "30": {
+  "must": {
+   "pipeline_tag": [
+    "translation"
+   ]
+  },
+  "boost": {
+   "source": "hf"
+  }
+ },
+ "31": {
+  "must": {
+   "pipeline_tag": [
+    "automatic-speech-recognition"
+   ]
+  }
+ },
+ "32": {
+  "must": {
+   "pipeline_tag": [
+    "text-to-speech"
+   ]
+  }
+ },
+ "33": {
+  "must": {
+   "pipeline_tag": [
+    "image-to-text"
+   ]
+  }
+ },
+ "34": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "max_params_b": 4
+  },
+  "boost": {
+   "cost_free": true
+  }
+ },
+ "35": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "reasoning",
+    "thinking",
+    "r1",
+    "qwq",
+    "o1",
+    "o3",
+    "o4"
+   ]
+  }
+ },
+ "36": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "name_regex": "qwen|deepseek|glm|yi-|internlm|baichuan|minimax|moonshot|kimi"
+  }
+ },
+ "37": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "name_regex": "llama|meta-"
+  }
+ },
+ "38": {
+  "must_any": [
+   {
+    "pipeline_tag": [
+     "image-to-text"
+    ]
+   },
+   {
+    "pipeline_tag": [
+     "text-generation"
+    ],
+    "text_any": [
+     "vision",
+     "-vl",
+     "llava",
+     "pixtral",
+     "vlm"
+    ]
+   }
+  ],
+  "boost": {
+   "text_any": [
+    "vision",
+    "-vl",
+    "llava",
+    "pixtral",
+    "vlm"
+   ]
+  }
+ },
+ "39": {
+  "must": {
+   "pipeline_tag": [
+    "object-detection"
+   ]
+  }
+ },
+ "40": {
+  "must": {
+   "pipeline_tag": [
+    "image-to-text"
+   ],
+   "text_any": [
+    "ocr",
+    "trocr",
+    "donut",
+    "nougat",
+    "got"
+   ]
+  }
+ },
+ "41": {
+  "must": {
+   "pipeline_tag": [
+    "feature-extraction"
+   ]
+  },
+  "boost": {
+   "text_any": [
+    "korean",
+    "한국어",
+    "ko-",
+    "-ko",
+    "exaone",
+    "multilingual",
+    "bge-m3"
+   ]
+  }
+ },
+ "42": {
+  "must": {
+   "pipeline_tag": [
+    "text-classification"
+   ],
+   "text_any": [
+    "sentiment",
+    "감정",
+    "nsmc",
+    "emotion"
+   ]
+  },
+  "boost": {
+   "text_any": [
+    "korean",
+    "한국어",
+    "ko-",
+    "-ko",
+    "exaone",
+    "multilingual"
+   ]
+  }
+ },
+ "43": {
+  "must": {
+   "pipeline_tag": [
+    "automatic-speech-recognition"
+   ]
+  }
+ },
+ "44": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "max_params_b": 1.5
+  }
+ },
+ "45": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "max_params_b": 8,
+   "source": "hf"
+  }
+ },
+ "46": {
+  "must": {
+   "pipeline_tag": [
+    "image-to-image"
+   ]
+  }
+ },
+ "47": {
+  "must": {
+   "pipeline_tag": [
+    "image-segmentation"
+   ]
+  }
+ },
+ "48": {
+  "must": {
+   "pipeline_tag": [
+    "image-to-image"
+   ],
+   "text_any": [
+    "upscale",
+    "super-resolution",
+    "esrgan",
+    "swin2sr"
+   ]
+  }
+ },
+ "49": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "math",
+    "mathstral",
+    "r1",
+    "qwq"
+   ]
+  }
+ },
+ "50": {
+  "must": {
+   "text_any": [
+    "legal",
+    "law",
+    "법률"
+   ]
+  }
+ },
+ "51": {
+  "must": {
+   "text_any": [
+    "medical",
+    "clinical",
+    "biomed",
+    "의료"
+   ]
+  }
+ },
+ "52": {
+  "must": {
+   "pipeline_tag": [
+    "text-classification",
+    "zero-shot-classification"
+   ]
+  },
+  "boost": {
+   "pipeline_tag": [
+    "zero-shot-classification"
+   ]
+  }
+ },
+ "53": {
+  "must": {
+   "pipeline_tag": [
+    "question-answering"
+   ]
+  }
+ },
+ "54": {
+  "must": {
+   "pipeline_tag": [
+    "translation"
+   ],
+   "text_any": [
+    "ja",
+    "japanese",
+    "jpn",
+    "multilingual",
+    "nllb",
+    "m2m",
+    "madlad"
+   ]
+  }
+ },
+ "55": {
+  "must": {
+   "pipeline_tag": [
+    "text-to-speech"
+   ],
+   "text_any": [
+    "clone",
+    "cloning",
+    "xtts",
+    "voice",
+    "zero-shot",
+    "f5-tts"
+   ]
+  }
+ },
+ "56": {
+  "must": {
+   "pipeline_tag": [
+    "text-to-audio"
+   ]
+  }
+ },
+ "57": {
+  "must": {
+   "pipeline_tag": [
+    "image-classification"
+   ],
+   "text_any": [
+    "emotion",
+    "expression",
+    "face",
+    "facial"
+   ]
+  }
+ },
+ "58": {
+  "must": {
+   "pipeline_tag": [
+    "token-classification"
+   ]
+  }
+ },
+ "59": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "story",
+    "creative",
+    "roleplay",
+    "novel",
+    "소설"
+   ]
+  },
+  "boost": {
+   "text_any": [
+    "korean",
+    "한국어",
+    "ko-",
+    "-ko",
+    "exaone",
+    "multilingual"
+   ]
+  }
+ },
+ "60": {
+  "must": {
+   "pipeline_tag": [
+    "text-classification"
+   ],
+   "text_any": [
+    "spam",
+    "스팸",
+    "phishing"
+   ]
+  }
+ },
+ "61": {
+  "must": {
+   "pipeline_tag": [
+    "conversational",
+    "text-generation"
+   ],
+   "text_any": [
+    "chat",
+    "instruct"
+   ],
+   "source": "openrouter",
+   "max_price_in": 0.5
+  },
+  "boost": {
+   "max_price_in": 0.15
+  }
+ },
+ "62": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "source": "openrouter",
+   "max_price_in": 0.5
+  }
+ },
+ "63": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "code",
+    "coder",
+    "coding",
+    "codestral",
+    "starcoder",
+    "codegemma"
+   ],
+   "max_params_b": 8
+  }
+ },
+ "64": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "korean",
+    "한국어",
+    "ko-",
+    "-ko",
+    "exaone",
+    "multilingual",
+    "qwen"
+   ]
+  }
+ },
+ "65": {
+  "must": {
+   "pipeline_tag": [
+    "image-to-text"
+   ],
+   "text_any": [
+    "chart",
+    "table",
+    "doc",
+    "pix2struct",
+    "donut",
+    "-vl"
+   ]
+  }
+ },
+ "66": {
+  "must": {
+   "pipeline_tag": [
+    "image-to-image"
+   ],
+   "text_any": [
+    "style",
+    "cartoon",
+    "anime",
+    "watercolor",
+    "ghibli"
+   ]
+  }
+ },
+ "67": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "source": "hf",
+   "cost_free": true
+  },
+  "boost": {
+   "max_params_b": 8
+  }
+ },
+ "68": {
+  "must": {
+   "pipeline_tag": [
+    "text-to-image"
+   ],
+   "text_any": [
+    "turbo",
+    "lcm",
+    "lightning",
+    "sdxl",
+    "small",
+    "tiny",
+    "lite",
+    "1-5"
+   ]
+  }
+ },
+ "69": {
+  "must": {
+   "pipeline_tag": [
+    "image-classification"
+   ]
+  }
+ },
+ "70": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "text_any": [
+    "code",
+    "coder",
+    "coding",
+    "codestral",
+    "starcoder",
+    "codegemma"
+   ]
+  }
+ },
+ "71": {
+  "must": {
+   "pipeline_tag": [
+    "text-to-image"
+   ]
+  },
+  "boost": {
+   "cost_free": true
+  }
+ },
+ "72": {
+  "must": {
+   "pipeline_tag": [
+    "automatic-speech-recognition"
+   ]
+  },
+  "boost": {
+   "text_any": [
+    "korean",
+    "ko",
+    "multilingual",
+    "whisper"
+   ]
+  }
+ },
+ "73": {
+  "must": {
+   "pipeline_tag": [
+    "text-generation"
+   ],
+   "max_params_b": 4
+  }
+ },
+ "74": {
+  "must": {
+   "pipeline_tag": [
+    "feature-extraction"
+   ]
+  }
+ }
+}

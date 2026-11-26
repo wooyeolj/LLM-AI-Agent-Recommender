@@ -1,0 +1,27 @@
+{
+  "benchmark": "embedding model comparison",
+  "script": "scripts/bench_embedding_model.py",
+  "description": "dragonkue/BGE-m3-ko vs Qwen/Qwen3-Embedding-0.6B, PIPELINE_KO 매핑 텍스트 기준 순수 코사인 유사도 top-5 (리랭커 미적용)",
+  "n": 45,
+  "excluded_eval_ids": [1, 92, 93, 94, 95, 96, 97, 98, 99, 100],
+  "results": {
+    "bge-m3-ko": {
+      "model": "dragonkue/BGE-m3-ko",
+      "hit_at_5": 0.6,
+      "mrr": 0.5144444444444444,
+      "avg_query_encode_ms": 717.1390663333215
+    },
+    "qwen3-embedding-0.6b": {
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "hit_at_5": 0.5333333333333333,
+      "mrr": 0.4203703703703704,
+      "avg_query_encode_ms": 719.7431295999397
+    }
+  },
+  "diff": {
+    "hit_at_5": "0.600 vs 0.533",
+    "mrr": "0.514 vs 0.420",
+    "encode_latency_ms": "717.1 vs 719.7 (negligible)"
+  },
+  "note": "콘솔 출력만 존재, 원본 raw 로그는 보관되지 않음 (스크립트 자체는 scripts/bench_embedding_model.py 에 보존됨)"
+}

@@ -1,0 +1,1408 @@
+{
+  "qwen3:4b": [
+    {
+      "ttft": 1189.9952326300008,
+      "total_time": 1195.4464668370001,
+      "tokens_per_sec": 1.9853633884312347,
+      "eval_count": 2255,
+      "answer_chars": 16,
+      "id": 1,
+      "repeat": 1
+    },
+    {
+      "ttft": 792.2221467630006,
+      "total_time": 820.1938521780012,
+      "tokens_per_sec": 2.5050653915362524,
+      "eval_count": 1918,
+      "answer_chars": 154,
+      "id": 2,
+      "repeat": 1
+    },
+    {
+      "ttft": 164.1252618419985,
+      "total_time": 199.70628941599898,
+      "tokens_per_sec": 3.3166734229890475,
+      "eval_count": 591,
+      "answer_chars": 174,
+      "id": 3,
+      "repeat": 1
+    },
+    {
+      "ttft": 400.2813952539982,
+      "total_time": 499.51651423899966,
+      "tokens_per_sec": 3.0373639245927366,
+      "eval_count": 1415,
+      "answer_chars": 420,
+      "id": 4,
+      "repeat": 1
+    },
+    {
+      "ttft": 599.1273420590005,
+      "total_time": 601.0089277810002,
+      "tokens_per_sec": 2.9058244034244964,
+      "eval_count": 1738,
+      "answer_chars": 16,
+      "id": 5,
+      "repeat": 1
+    },
+    {
+      "ttft": 341.407603458003,
+      "total_time": 349.81230987100207,
+      "tokens_per_sec": 4.80108642502863,
+      "eval_count": 1519,
+      "answer_chars": 123,
+      "id": 6,
+      "repeat": 1
+    },
+    {
+      "ttft": 358.3931684509989,
+      "total_time": 382.1286132280002,
+      "tokens_per_sec": 7.223402900722509,
+      "eval_count": 2592,
+      "answer_chars": 552,
+      "id": 7,
+      "repeat": 1
+    },
+    {
+      "ttft": 111.716315914,
+      "total_time": 144.2793218400002,
+      "tokens_per_sec": 8.787720362009422,
+      "eval_count": 1131,
+      "answer_chars": 441,
+      "id": 8,
+      "repeat": 1
+    },
+    {
+      "ttft": 47.03249321199837,
+      "total_time": 64.86619537799925,
+      "tokens_per_sec": 9.546055908731379,
+      "eval_count": 468,
+      "answer_chars": 284,
+      "id": 9,
+      "repeat": 1
+    },
+    {
+      "ttft": 395.8671956560029,
+      "total_time": 397.08655065300263,
+      "tokens_per_sec": 8.082361548297667,
+      "eval_count": 3187,
+      "answer_chars": 16,
+      "id": 10,
+      "repeat": 1
+    },
+    {
+      "ttft": 241.39077034000002,
+      "total_time": 266.19380065000223,
+      "tokens_per_sec": 7.750300880859071,
+      "eval_count": 1894,
+      "answer_chars": 298,
+      "id": 1,
+      "repeat": 2
+    },
+    {
+      "ttft": 300.2161549499979,
+      "total_time": 333.4701688339992,
+      "tokens_per_sec": 7.346479599720262,
+      "eval_count": 2262,
+      "answer_chars": 349,
+      "id": 2,
+      "repeat": 2
+    },
+    {
+      "ttft": 74.85574656799872,
+      "total_time": 86.63059920399974,
+      "tokens_per_sec": 8.562670835576242,
+      "eval_count": 617,
+      "answer_chars": 158,
+      "id": 3,
+      "repeat": 2
+    },
+    {
+      "ttft": 530.5953145790008,
+      "total_time": 541.1371768140016,
+      "tokens_per_sec": 6.567505468932867,
+      "eval_count": 3400,
+      "answer_chars": 128,
+      "id": 4,
+      "repeat": 2
+    },
+    {
+      "ttft": 191.57740018900222,
+      "total_time": 198.80857123299938,
+      "tokens_per_sec": 8.449562225129247,
+      "eval_count": 1618,
+      "answer_chars": 80,
+      "id": 5,
+      "repeat": 2
+    },
+    {
+      "ttft": 127.98168685500059,
+      "total_time": 128.94695606900132,
+      "tokens_per_sec": 8.183676625666205,
+      "eval_count": 866,
+      "answer_chars": 16,
+      "id": 6,
+      "repeat": 2
+    },
+    {
+      "ttft": 330.8585473990024,
+      "total_time": 349.221398675003,
+      "tokens_per_sec": 7.0770706669177645,
+      "eval_count": 2309,
+      "answer_chars": 244,
+      "id": 7,
+      "repeat": 2
+    },
+    {
+      "ttft": 267.5899710449994,
+      "total_time": 307.81371356399904,
+      "tokens_per_sec": 7.561337682164167,
+      "eval_count": 2201,
+      "answer_chars": 437,
+      "id": 8,
+      "repeat": 2
+    },
+    {
+      "ttft": 58.157405451998784,
+      "total_time": 67.76864305499839,
+      "tokens_per_sec": 8.751136552201555,
+      "eval_count": 442,
+      "answer_chars": 131,
+      "id": 9,
+      "repeat": 2
+    },
+    {
+      "ttft": 416.83916214499914,
+      "total_time": 418.18555291400116,
+      "tokens_per_sec": 7.5150890896310445,
+      "eval_count": 3120,
+      "answer_chars": 16,
+      "id": 10,
+      "repeat": 2
+    },
+    {
+      "ttft": 119.21801677699841,
+      "total_time": 131.09011864999775,
+      "tokens_per_sec": 8.093011787677472,
+      "eval_count": 870,
+      "answer_chars": 160,
+      "id": 1,
+      "repeat": 3
+    },
+    {
+      "ttft": 568.1773866999974,
+      "total_time": 594.8260336499989,
+      "tokens_per_sec": 6.526071622675017,
+      "eval_count": 3704,
+      "answer_chars": 736,
+      "id": 2,
+      "repeat": 3
+    },
+    {
+      "ttft": 73.50124217399934,
+      "total_time": 80.64918012199996,
+      "tokens_per_sec": 8.872550988733927,
+      "eval_count": 528,
+      "answer_chars": 100,
+      "id": 3,
+      "repeat": 3
+    },
+    {
+      "ttft": 588.3038373540003,
+      "total_time": 596.4194141890002,
+      "tokens_per_sec": 6.562419577406251,
+      "eval_count": 3745,
+      "answer_chars": 87,
+      "id": 4,
+      "repeat": 3
+    },
+    {
+      "ttft": 228.5640540259992,
+      "total_time": 229.7364102870015,
+      "tokens_per_sec": 7.842040914177299,
+      "eval_count": 1741,
+      "answer_chars": 16,
+      "id": 5,
+      "repeat": 3
+    },
+    {
+      "ttft": 109.39927982599693,
+      "total_time": 116.22845377699923,
+      "tokens_per_sec": 8.200605458313829,
+      "eval_count": 759,
+      "answer_chars": 92,
+      "id": 6,
+      "repeat": 3
+    },
+    {
+      "ttft": 457.1400740559984,
+      "total_time": 475.42784284699883,
+      "tokens_per_sec": 7.135565863102406,
+      "eval_count": 3220,
+      "answer_chars": 203,
+      "id": 7,
+      "repeat": 3
+    },
+    {
+      "ttft": 309.71097900899986,
+      "total_time": 332.7544724859981,
+      "tokens_per_sec": 8.855994933656739,
+      "eval_count": 2819,
+      "answer_chars": 270,
+      "id": 8,
+      "repeat": 3
+    },
+    {
+      "ttft": 88.64369454700136,
+      "total_time": 99.0629762230019,
+      "tokens_per_sec": 10.480535439304262,
+      "eval_count": 880,
+      "answer_chars": 190,
+      "id": 9,
+      "repeat": 3
+    },
+    {
+      "ttft": 120.73000181600219,
+      "total_time": 125.8755039960015,
+      "tokens_per_sec": 11.021535737198484,
+      "eval_count": 1369,
+      "answer_chars": 75,
+      "id": 10,
+      "repeat": 3
+    },
+    {
+      "ttft": 166.61212634899857,
+      "total_time": 179.0934306249983,
+      "tokens_per_sec": 9.709905799671315,
+      "eval_count": 1547,
+      "answer_chars": 173,
+      "id": 1,
+      "repeat": 4
+    },
+    {
+      "ttft": 126.51909908599919,
+      "total_time": 153.47477827500188,
+      "tokens_per_sec": 9.853860831392401,
+      "eval_count": 1293,
+      "answer_chars": 410,
+      "id": 2,
+      "repeat": 4
+    },
+    {
+      "ttft": 74.58227979000003,
+      "total_time": 85.09916059600073,
+      "tokens_per_sec": 10.673740779030245,
+      "eval_count": 772,
+      "answer_chars": 149,
+      "id": 3,
+      "repeat": 4
+    },
+    {
+      "ttft": 262.85856445899844,
+      "total_time": 300.8787829599969,
+      "tokens_per_sec": 8.858002845443771,
+      "eval_count": 2481,
+      "answer_chars": 429,
+      "id": 4,
+      "repeat": 4
+    },
+    {
+      "ttft": 179.20007074099703,
+      "total_time": 184.09892223699717,
+      "tokens_per_sec": 10.579333430655614,
+      "eval_count": 1930,
+      "answer_chars": 74,
+      "id": 5,
+      "repeat": 4
+    },
+    {
+      "ttft": 91.88313195500086,
+      "total_time": 97.28809191400069,
+      "tokens_per_sec": 10.43958136853155,
+      "eval_count": 796,
+      "answer_chars": 93,
+      "id": 6,
+      "repeat": 4
+    },
+    {
+      "ttft": 264.15175114999874,
+      "total_time": 274.94945943999846,
+      "tokens_per_sec": 9.102639624221124,
+      "eval_count": 2314,
+      "answer_chars": 160,
+      "id": 7,
+      "repeat": 4
+    },
+    {
+      "ttft": 260.03796635600156,
+      "total_time": 296.30192908699973,
+      "tokens_per_sec": 9.087088680221582,
+      "eval_count": 2556,
+      "answer_chars": 444,
+      "id": 8,
+      "repeat": 4
+    },
+    {
+      "ttft": 35.39864729799956,
+      "total_time": 45.60956296499717,
+      "tokens_per_sec": 11.208903334502478,
+      "eval_count": 350,
+      "answer_chars": 222,
+      "id": 9,
+      "repeat": 4
+    },
+    {
+      "ttft": 251.9121705079997,
+      "total_time": 257.2317401090004,
+      "tokens_per_sec": 9.914828759539116,
+      "eval_count": 2528,
+      "answer_chars": 64,
+      "id": 10,
+      "repeat": 4
+    },
+    {
+      "ttft": 194.500626088,
+      "total_time": 195.4951488830011,
+      "tokens_per_sec": 9.594520094609393,
+      "eval_count": 1687,
+      "answer_chars": 16,
+      "id": 1,
+      "repeat": 5
+    },
+    {
+      "ttft": 415.34594478200233,
+      "total_time": 434.7373677680007,
+      "tokens_per_sec": 8.395497928654716,
+      "eval_count": 3453,
+      "answer_chars": 300,
+      "id": 2,
+      "repeat": 5
+    },
+    {
+      "ttft": 73.26318356000047,
+      "total_time": 74.06118288700236,
+      "tokens_per_sec": 10.963293570678083,
+      "eval_count": 616,
+      "answer_chars": 16,
+      "id": 3,
+      "repeat": 5
+    },
+    {
+      "ttft": 182.46695011499833,
+      "total_time": 219.55954717799978,
+      "tokens_per_sec": 9.477165452522689,
+      "eval_count": 1883,
+      "answer_chars": 513,
+      "id": 4,
+      "repeat": 5
+    },
+    {
+      "ttft": 273.5200306020015,
+      "total_time": 276.32611778700084,
+      "tokens_per_sec": 9.708500302201553,
+      "eval_count": 2663,
+      "answer_chars": 29,
+      "id": 5,
+      "repeat": 5
+    },
+    {
+      "ttft": 94.87710153400258,
+      "total_time": 100.89254965500004,
+      "tokens_per_sec": 10.274687446080586,
+      "eval_count": 839,
+      "answer_chars": 102,
+      "id": 6,
+      "repeat": 5
+    },
+    {
+      "ttft": 337.39066931100024,
+      "total_time": 345.078505038,
+      "tokens_per_sec": 8.688958941970549,
+      "eval_count": 2819,
+      "answer_chars": 99,
+      "id": 7,
+      "repeat": 5
+    },
+    {
+      "ttft": 350.71900208399893,
+      "total_time": 366.5098994559994,
+      "tokens_per_sec": 8.643230984646083,
+      "eval_count": 3038,
+      "answer_chars": 173,
+      "id": 8,
+      "repeat": 5
+    },
+    {
+      "ttft": 125.75677660099973,
+      "total_time": 139.88002020299973,
+      "tokens_per_sec": 10.178046814406086,
+      "eval_count": 1277,
+      "answer_chars": 199,
+      "id": 9,
+      "repeat": 5
+    },
+    {
+      "ttft": 172.63720151099915,
+      "total_time": 205.64979555299942,
+      "tokens_per_sec": 10.237734187807359,
+      "eval_count": 2085,
+      "answer_chars": 456,
+      "id": 10,
+      "repeat": 5
+    }
+  ],
+  "llama3.2:3b": [
+    {
+      "ttft": 45.64685199499945,
+      "total_time": 112.44207309400008,
+      "tokens_per_sec": 2.6114480219181315,
+      "eval_count": 174,
+      "answer_chars": 352,
+      "id": 1,
+      "repeat": 1
+    },
+    {
+      "ttft": 40.001235877,
+      "total_time": 47.65632362299948,
+      "tokens_per_sec": 3.800510456519374,
+      "eval_count": 29,
+      "answer_chars": 52,
+      "id": 2,
+      "repeat": 1
+    },
+    {
+      "ttft": 15.854873774000225,
+      "total_time": 25.87494676500137,
+      "tokens_per_sec": 5.414725834774467,
+      "eval_count": 54,
+      "answer_chars": 87,
+      "id": 3,
+      "repeat": 1
+    },
+    {
+      "ttft": 36.72108715599825,
+      "total_time": 179.55781769700116,
+      "tokens_per_sec": 4.030951398087698,
+      "eval_count": 574,
+      "answer_chars": 1784,
+      "id": 4,
+      "repeat": 1
+    },
+    {
+      "ttft": 12.776550786998996,
+      "total_time": 21.715897011999914,
+      "tokens_per_sec": 4.831274387816667,
+      "eval_count": 43,
+      "answer_chars": 71,
+      "id": 5,
+      "repeat": 1
+    },
+    {
+      "ttft": 24.147441110999353,
+      "total_time": 27.902264218999335,
+      "tokens_per_sec": 13.439374582512045,
+      "eval_count": 50,
+      "answer_chars": 115,
+      "id": 6,
+      "repeat": 1
+    },
+    {
+      "ttft": 23.939562371000648,
+      "total_time": 34.50440875200002,
+      "tokens_per_sec": 12.310117535619488,
+      "eval_count": 129,
+      "answer_chars": 354,
+      "id": 7,
+      "repeat": 1
+    },
+    {
+      "ttft": 10.734406059000321,
+      "total_time": 34.299238772000535,
+      "tokens_per_sec": 12.36357282624388,
+      "eval_count": 289,
+      "answer_chars": 693,
+      "id": 8,
+      "repeat": 1
+    },
+    {
+      "ttft": 10.507387511999696,
+      "total_time": 29.675150350998592,
+      "tokens_per_sec": 12.674047279844034,
+      "eval_count": 241,
+      "answer_chars": 556,
+      "id": 9,
+      "repeat": 1
+    },
+    {
+      "ttft": 8.987721019002493,
+      "total_time": 37.66966283900183,
+      "tokens_per_sec": 13.08151571252079,
+      "eval_count": 372,
+      "answer_chars": 795,
+      "id": 10,
+      "repeat": 1
+    },
+    {
+      "ttft": 15.186023368998576,
+      "total_time": 39.767519624998386,
+      "tokens_per_sec": 11.228681043295326,
+      "eval_count": 274,
+      "answer_chars": 648,
+      "id": 1,
+      "repeat": 2
+    },
+    {
+      "ttft": 25.528898223998112,
+      "total_time": 39.812834689997544,
+      "tokens_per_sec": 12.207229138905914,
+      "eval_count": 173,
+      "answer_chars": 446,
+      "id": 2,
+      "repeat": 2
+    },
+    {
+      "ttft": 10.970149018001393,
+      "total_time": 27.15799573500044,
+      "tokens_per_sec": 12.457526533555468,
+      "eval_count": 200,
+      "answer_chars": 416,
+      "id": 3,
+      "repeat": 2
+    },
+    {
+      "ttft": 22.810119025001768,
+      "total_time": 57.860014530000626,
+      "tokens_per_sec": 11.845692064376763,
+      "eval_count": 412,
+      "answer_chars": 932,
+      "id": 4,
+      "repeat": 2
+    },
+    {
+      "ttft": 0.6683330759988166,
+      "total_time": 2.8283491779984615,
+      "tokens_per_sec": 14.512156715945224,
+      "eval_count": 31,
+      "answer_chars": 49,
+      "id": 5,
+      "repeat": 2
+    },
+    {
+      "ttft": 15.076221102997806,
+      "total_time": 24.709085687998595,
+      "tokens_per_sec": 11.931713596102478,
+      "eval_count": 114,
+      "answer_chars": 200,
+      "id": 6,
+      "repeat": 2
+    },
+    {
+      "ttft": 23.679740535000747,
+      "total_time": 34.46062248999806,
+      "tokens_per_sec": 11.222619362602568,
+      "eval_count": 120,
+      "answer_chars": 409,
+      "id": 7,
+      "repeat": 2
+    },
+    {
+      "ttft": 18.11705764600265,
+      "total_time": 34.379550822002784,
+      "tokens_per_sec": 12.092982982618349,
+      "eval_count": 195,
+      "answer_chars": 589,
+      "id": 8,
+      "repeat": 2
+    },
+    {
+      "ttft": 12.036272191002354,
+      "total_time": 28.65249475300152,
+      "tokens_per_sec": 12.31909361193166,
+      "eval_count": 203,
+      "answer_chars": 421,
+      "id": 9,
+      "repeat": 2
+    },
+    {
+      "ttft": 8.831150090001756,
+      "total_time": 58.62909836200197,
+      "tokens_per_sec": 12.227459957625271,
+      "eval_count": 604,
+      "answer_chars": 1357,
+      "id": 10,
+      "repeat": 2
+    },
+    {
+      "ttft": 14.913978681001026,
+      "total_time": 33.769228123001085,
+      "tokens_per_sec": 11.123350706103865,
+      "eval_count": 208,
+      "answer_chars": 428,
+      "id": 1,
+      "repeat": 3
+    },
+    {
+      "ttft": 25.181882065000536,
+      "total_time": 35.55941828900177,
+      "tokens_per_sec": 12.043463854450232,
+      "eval_count": 124,
+      "answer_chars": 333,
+      "id": 2,
+      "repeat": 3
+    },
+    {
+      "ttft": 10.701720817000023,
+      "total_time": 29.854148992002592,
+      "tokens_per_sec": 12.10490592683043,
+      "eval_count": 230,
+      "answer_chars": 422,
+      "id": 3,
+      "repeat": 3
+    },
+    {
+      "ttft": 24.455019215998618,
+      "total_time": 65.35938675600119,
+      "tokens_per_sec": 11.057952478040697,
+      "eval_count": 449,
+      "answer_chars": 1004,
+      "id": 4,
+      "repeat": 3
+    },
+    {
+      "ttft": 0.7395829589986533,
+      "total_time": 3.6251384940005664,
+      "tokens_per_sec": 14.015608860528188,
+      "eval_count": 40,
+      "answer_chars": 70,
+      "id": 5,
+      "repeat": 3
+    },
+    {
+      "ttft": 14.743541536998237,
+      "total_time": 24.280818970997643,
+      "tokens_per_sec": 12.47319034533094,
+      "eval_count": 118,
+      "answer_chars": 267,
+      "id": 6,
+      "repeat": 3
+    },
+    {
+      "ttft": 20.106418387000303,
+      "total_time": 23.408367920001183,
+      "tokens_per_sec": 14.380258659995,
+      "eval_count": 47,
+      "answer_chars": 87,
+      "id": 7,
+      "repeat": 3
+    },
+    {
+      "ttft": 15.177434926001297,
+      "total_time": 34.58967208800095,
+      "tokens_per_sec": 15.647127597813833,
+      "eval_count": 301,
+      "answer_chars": 605,
+      "id": 8,
+      "repeat": 3
+    },
+    {
+      "ttft": 10.210197781998431,
+      "total_time": 21.88282216299922,
+      "tokens_per_sec": 15.479177342409544,
+      "eval_count": 179,
+      "answer_chars": 393,
+      "id": 9,
+      "repeat": 3
+    },
+    {
+      "ttft": 0.7480409390009299,
+      "total_time": 28.733784235999337,
+      "tokens_per_sec": 15.581938749247184,
+      "eval_count": 432,
+      "answer_chars": 854,
+      "id": 10,
+      "repeat": 3
+    },
+    {
+      "ttft": 12.649731959001656,
+      "total_time": 15.899480055999447,
+      "tokens_per_sec": 15.848630281599625,
+      "eval_count": 51,
+      "answer_chars": 134,
+      "id": 1,
+      "repeat": 4
+    },
+    {
+      "ttft": 13.769840192999254,
+      "total_time": 34.72605790799935,
+      "tokens_per_sec": 14.438179277342892,
+      "eval_count": 300,
+      "answer_chars": 780,
+      "id": 2,
+      "repeat": 4
+    },
+    {
+      "ttft": 9.284580614999868,
+      "total_time": 23.737553126997227,
+      "tokens_per_sec": 15.428244902802783,
+      "eval_count": 221,
+      "answer_chars": 518,
+      "id": 3,
+      "repeat": 4
+    },
+    {
+      "ttft": 20.065468436001538,
+      "total_time": 33.993168961002084,
+      "tokens_per_sec": 14.124983063203642,
+      "eval_count": 195,
+      "answer_chars": 383,
+      "id": 4,
+      "repeat": 4
+    },
+    {
+      "ttft": 0.5026110030012205,
+      "total_time": 5.239492216001963,
+      "tokens_per_sec": 17.279578850123755,
+      "eval_count": 81,
+      "answer_chars": 190,
+      "id": 5,
+      "repeat": 4
+    },
+    {
+      "ttft": 14.123966328999813,
+      "total_time": 20.083894135001174,
+      "tokens_per_sec": 15.582603222075743,
+      "eval_count": 92,
+      "answer_chars": 201,
+      "id": 6,
+      "repeat": 4
+    },
+    {
+      "ttft": 13.273003375998087,
+      "total_time": 19.619257528000162,
+      "tokens_per_sec": 15.584668926777937,
+      "eval_count": 98,
+      "answer_chars": 288,
+      "id": 7,
+      "repeat": 4
+    },
+    {
+      "ttft": 16.498911639002472,
+      "total_time": 39.213725039000565,
+      "tokens_per_sec": 14.656709403791352,
+      "eval_count": 330,
+      "answer_chars": 712,
+      "id": 8,
+      "repeat": 4
+    },
+    {
+      "ttft": 10.075076119999721,
+      "total_time": 28.19598201199915,
+      "tokens_per_sec": 14.2547990701152,
+      "eval_count": 256,
+      "answer_chars": 532,
+      "id": 9,
+      "repeat": 4
+    },
+    {
+      "ttft": 0.727120201998332,
+      "total_time": 18.20253996199972,
+      "tokens_per_sec": 15.367203871569435,
+      "eval_count": 266,
+      "answer_chars": 500,
+      "id": 10,
+      "repeat": 4
+    },
+    {
+      "ttft": 12.64728976400147,
+      "total_time": 28.563536688001477,
+      "tokens_per_sec": 14.453911204611767,
+      "eval_count": 228,
+      "answer_chars": 531,
+      "id": 1,
+      "repeat": 5
+    },
+    {
+      "ttft": 20.643488287001674,
+      "total_time": 33.549116190999484,
+      "tokens_per_sec": 13.989381316502351,
+      "eval_count": 179,
+      "answer_chars": 444,
+      "id": 2,
+      "repeat": 5
+    },
+    {
+      "ttft": 9.597447102001752,
+      "total_time": 27.38144009000098,
+      "tokens_per_sec": 14.867651916719474,
+      "eval_count": 262,
+      "answer_chars": 493,
+      "id": 3,
+      "repeat": 5
+    },
+    {
+      "ttft": 13.487193475000822,
+      "total_time": 27.805220233,
+      "tokens_per_sec": 14.157529034391729,
+      "eval_count": 201,
+      "answer_chars": 457,
+      "id": 4,
+      "repeat": 5
+    },
+    {
+      "ttft": 0.5591125309983909,
+      "total_time": 11.854588605001481,
+      "tokens_per_sec": 16.98427858342805,
+      "eval_count": 190,
+      "answer_chars": 412,
+      "id": 5,
+      "repeat": 5
+    },
+    {
+      "ttft": 13.256310634998954,
+      "total_time": 30.773858144999394,
+      "tokens_per_sec": 14.052458200118208,
+      "eval_count": 244,
+      "answer_chars": 504,
+      "id": 6,
+      "repeat": 5
+    },
+    {
+      "ttft": 20.238028611998743,
+      "total_time": 23.887089069998183,
+      "tokens_per_sec": 14.39675575487934,
+      "eval_count": 52,
+      "answer_chars": 121,
+      "id": 7,
+      "repeat": 5
+    },
+    {
+      "ttft": 15.268315011002414,
+      "total_time": 29.50006442599988,
+      "tokens_per_sec": 15.737478703316315,
+      "eval_count": 222,
+      "answer_chars": 454,
+      "id": 8,
+      "repeat": 5
+    },
+    {
+      "ttft": 10.679128050000145,
+      "total_time": 22.57328378999955,
+      "tokens_per_sec": 15.355544645996297,
+      "eval_count": 181,
+      "answer_chars": 494,
+      "id": 9,
+      "repeat": 5
+    },
+    {
+      "ttft": 0.6579432370017457,
+      "total_time": 10.496373866000795,
+      "tokens_per_sec": 16.32185342058792,
+      "eval_count": 159,
+      "answer_chars": 305,
+      "id": 10,
+      "repeat": 5
+    }
+  ],
+  "qwen3:4b_think_off": [
+    {
+      "ttft": 0.3327433439999936,
+      "total_time": 82.230769286,
+      "tokens_per_sec": 8.077575318953107,
+      "eval_count": 658,
+      "answer_chars": 2528,
+      "id": 1,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.2907816470000171,
+      "total_time": 227.92227242600006,
+      "tokens_per_sec": 7.185027942950089,
+      "eval_count": 1628,
+      "answer_chars": 5531,
+      "id": 2,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.30550114599998324,
+      "total_time": 59.33309256299992,
+      "tokens_per_sec": 7.852588922976091,
+      "eval_count": 461,
+      "answer_chars": 1802,
+      "id": 3,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.26392523399999845,
+      "total_time": 277.94233287399993,
+      "tokens_per_sec": 8.737423986901199,
+      "eval_count": 2414,
+      "answer_chars": 8837,
+      "id": 4,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.22768154300001697,
+      "total_time": 436.468204626,
+      "tokens_per_sec": 9.155149875143175,
+      "eval_count": 3972,
+      "answer_chars": 14539,
+      "id": 5,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.23019475799992506,
+      "total_time": 105.51637377599991,
+      "tokens_per_sec": 10.533590747063167,
+      "eval_count": 1102,
+      "answer_chars": 3940,
+      "id": 6,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 23.72591798900021,
+      "total_time": 416.7505943590004,
+      "tokens_per_sec": 8.833460823628322,
+      "eval_count": 3454,
+      "answer_chars": 12260,
+      "id": 7,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.22748100099988733,
+      "total_time": 344.47701509899935,
+      "tokens_per_sec": 9.210275996801187,
+      "eval_count": 3155,
+      "answer_chars": 13138,
+      "id": 8,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.22686724599952868,
+      "total_time": 58.94355191899922,
+      "tokens_per_sec": 11.224715482174235,
+      "eval_count": 655,
+      "answer_chars": 2478,
+      "id": 9,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.20970750099968427,
+      "total_time": 418.67158830399967,
+      "tokens_per_sec": 9.337777130386975,
+      "eval_count": 3887,
+      "answer_chars": 15073,
+      "id": 10,
+      "repeat": 1,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.21949291199962317,
+      "total_time": 71.70781476199954,
+      "tokens_per_sec": 10.935297065934282,
+      "eval_count": 777,
+      "answer_chars": 3025,
+      "id": 1,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 24.864672486000018,
+      "total_time": 405.1800751290002,
+      "tokens_per_sec": 8.981223613774999,
+      "eval_count": 3398,
+      "answer_chars": 10058,
+      "id": 2,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.21626673099945037,
+      "total_time": 31.872096886999316,
+      "tokens_per_sec": 11.763544973820256,
+      "eval_count": 370,
+      "answer_chars": 1441,
+      "id": 3,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.22244117399986862,
+      "total_time": 354.1515829129994,
+      "tokens_per_sec": 9.040747001830763,
+      "eval_count": 3184,
+      "answer_chars": 12956,
+      "id": 4,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 5.274239667000074,
+      "total_time": 148.34266023100008,
+      "tokens_per_sec": 11.379103679237836,
+      "eval_count": 1618,
+      "answer_chars": 5490,
+      "id": 5,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.21017644600033236,
+      "total_time": 77.34629709700039,
+      "tokens_per_sec": 10.991598738151733,
+      "eval_count": 843,
+      "answer_chars": 3119,
+      "id": 6,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.27010182600042754,
+      "total_time": 291.601093796,
+      "tokens_per_sec": 9.39479173942107,
+      "eval_count": 2723,
+      "answer_chars": 9730,
+      "id": 7,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.22698427800060017,
+      "total_time": 184.46269883599962,
+      "tokens_per_sec": 10.334800311063363,
+      "eval_count": 1894,
+      "answer_chars": 7693,
+      "id": 8,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.23493018899898743,
+      "total_time": 98.46246521699868,
+      "tokens_per_sec": 11.083296650234328,
+      "eval_count": 1082,
+      "answer_chars": 4410,
+      "id": 9,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.19545615300012287,
+      "total_time": 201.22391193899966,
+      "tokens_per_sec": 10.873141315827086,
+      "eval_count": 2173,
+      "answer_chars": 8269,
+      "id": 10,
+      "repeat": 2,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.23114249900027062,
+      "total_time": 110.54272209800001,
+      "tokens_per_sec": 10.713931334366043,
+      "eval_count": 1175,
+      "answer_chars": 4800,
+      "id": 1,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.21840017099930265,
+      "total_time": 227.34146583999973,
+      "tokens_per_sec": 9.707321306200885,
+      "eval_count": 2193,
+      "answer_chars": 7843,
+      "id": 2,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.23025348199917062,
+      "total_time": 43.63735891899887,
+      "tokens_per_sec": 11.61397206156215,
+      "eval_count": 501,
+      "answer_chars": 2063,
+      "id": 3,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.2623557429997163,
+      "total_time": 375.7093716210002,
+      "tokens_per_sec": 9.037822158366177,
+      "eval_count": 3376,
+      "answer_chars": 13614,
+      "id": 4,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 36.825053626000226,
+      "total_time": 191.49739709300047,
+      "tokens_per_sec": 11.071653249266712,
+      "eval_count": 1702,
+      "answer_chars": 6587,
+      "id": 5,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 101.02615855499971,
+      "total_time": 154.56590298899937,
+      "tokens_per_sec": 11.083844946890121,
+      "eval_count": 590,
+      "answer_chars": 1988,
+      "id": 6,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 120.31911141700039,
+      "total_time": 297.5696915030003,
+      "tokens_per_sec": 9.960171861124191,
+      "eval_count": 1756,
+      "answer_chars": 6571,
+      "id": 7,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 12.53668375000052,
+      "total_time": 137.8661382859991,
+      "tokens_per_sec": 10.697739809034283,
+      "eval_count": 1333,
+      "answer_chars": 5026,
+      "id": 8,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 13.510569269999905,
+      "total_time": 82.61255054400135,
+      "tokens_per_sec": 11.238022249711081,
+      "eval_count": 772,
+      "answer_chars": 3500,
+      "id": 9,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.8146909160004725,
+      "total_time": 394.4844203270004,
+      "tokens_per_sec": 8.223418233209426,
+      "eval_count": 3222,
+      "answer_chars": 13241,
+      "id": 10,
+      "repeat": 3,
+      "label": "think_off"
+    },
+    {
+      "ttft": 23.29431353399923,
+      "total_time": 100.13770750399999,
+      "tokens_per_sec": 8.214987169573181,
+      "eval_count": 628,
+      "answer_chars": 2468,
+      "id": 1,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 26.232261238999854,
+      "total_time": 292.08113561499886,
+      "tokens_per_sec": 7.008802694583074,
+      "eval_count": 1855,
+      "answer_chars": 6911,
+      "id": 2,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 15.514076163000937,
+      "total_time": 60.254387303999465,
+      "tokens_per_sec": 7.975075572066606,
+      "eval_count": 355,
+      "answer_chars": 1497,
+      "id": 3,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 24.7563490370012,
+      "total_time": 456.59798499000135,
+      "tokens_per_sec": 6.5388272364483475,
+      "eval_count": 2812,
+      "answer_chars": 10532,
+      "id": 4,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.934440139999424,
+      "total_time": 214.62602022099964,
+      "tokens_per_sec": 8.2545050760829,
+      "eval_count": 1755,
+      "answer_chars": 6125,
+      "id": 5,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 23.055201801000294,
+      "total_time": 116.95873854199999,
+      "tokens_per_sec": 8.016557214806484,
+      "eval_count": 749,
+      "answer_chars": 2474,
+      "id": 6,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 22.065770799999882,
+      "total_time": 519.8990246070007,
+      "tokens_per_sec": 6.588146291535743,
+      "eval_count": 3266,
+      "answer_chars": 11420,
+      "id": 7,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 15.656233977999364,
+      "total_time": 409.47706430200014,
+      "tokens_per_sec": 6.886410093499233,
+      "eval_count": 2700,
+      "answer_chars": 10987,
+      "id": 8,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 16.878535235000527,
+      "total_time": 86.98383747600019,
+      "tokens_per_sec": 7.943150705914333,
+      "eval_count": 554,
+      "answer_chars": 2043,
+      "id": 9,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 1.085265936999349,
+      "total_time": 175.64759781000066,
+      "tokens_per_sec": 7.992410829882159,
+      "eval_count": 1388,
+      "answer_chars": 5234,
+      "id": 10,
+      "repeat": 4,
+      "label": "think_off"
+    },
+    {
+      "ttft": 22.55803006899987,
+      "total_time": 171.5783935390009,
+      "tokens_per_sec": 7.417847770042602,
+      "eval_count": 1100,
+      "answer_chars": 4614,
+      "id": 1,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 24.809925428000497,
+      "total_time": 319.63603535699986,
+      "tokens_per_sec": 6.77642334190213,
+      "eval_count": 1989,
+      "answer_chars": 7017,
+      "id": 2,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 15.762134278998928,
+      "total_time": 104.89182894399892,
+      "tokens_per_sec": 7.523192835329789,
+      "eval_count": 667,
+      "answer_chars": 2709,
+      "id": 3,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 25.633409121999648,
+      "total_time": 253.44137516299998,
+      "tokens_per_sec": 6.543467706625869,
+      "eval_count": 1484,
+      "answer_chars": 5327,
+      "id": 4,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.896263254000587,
+      "total_time": 99.73991486700106,
+      "tokens_per_sec": 7.925676376462975,
+      "eval_count": 779,
+      "answer_chars": 2825,
+      "id": 5,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 26.40956172299957,
+      "total_time": 134.6898536109984,
+      "tokens_per_sec": 7.405135676134326,
+      "eval_count": 798,
+      "answer_chars": 2753,
+      "id": 6,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 21.178215906000332,
+      "total_time": 427.26937161500064,
+      "tokens_per_sec": 6.535397657967922,
+      "eval_count": 2643,
+      "answer_chars": 9807,
+      "id": 7,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 15.002409510001598,
+      "total_time": 258.4237232790001,
+      "tokens_per_sec": 7.0121128943868145,
+      "eval_count": 1699,
+      "answer_chars": 6212,
+      "id": 8,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 16.6344410970014,
+      "total_time": 56.05624824199913,
+      "tokens_per_sec": 8.699327716295935,
+      "eval_count": 341,
+      "answer_chars": 1364,
+      "id": 9,
+      "repeat": 5,
+      "label": "think_off"
+    },
+    {
+      "ttft": 0.9992764239977987,
+      "total_time": 261.8520950489983,
+      "tokens_per_sec": 7.157920484234488,
+      "eval_count": 1858,
+      "answer_chars": 6988,
+      "id": 10,
+      "repeat": 5,
+      "label": "think_off"
+    }
+  ]
+}

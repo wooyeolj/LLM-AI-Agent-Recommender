@@ -1,0 +1,18 @@
+{
+  "benchmark": "singleton embedder instantiation (before/after)",
+  "script": "scripts/bench_singleton.py",
+  "description": "요청마다 SentenceTransformer를 새로 생성(기존 방식 가정)하는 경우와, LazyProxy로 한 번만 로드해 재사용하는 현재 운영 방식(singleton)을 비교",
+  "n": 5,
+  "results": {
+    "per_request_reinstantiation": {
+      "avg_latency_s": 3.210
+    },
+    "singleton_reused_instance": {
+      "avg_latency_s": 0.1486
+    }
+  },
+  "diff": {
+    "latency_reduction_pct": 95.4
+  },
+  "note": "콘솔 출력만 존재, 원본 raw 로그는 보관되지 않음 (스크립트 자체는 scripts/bench_singleton.py 에 보존됨)"
+}

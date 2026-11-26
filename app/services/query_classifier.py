@@ -5,16 +5,15 @@ from app.core.types import ItemType
 
 MODEL_KEYWORDS = [
     'gpt', 'llama', 'claude', 'gemini', 'deepseek',
-    '모델', 'llm', '언어모델', 'model', '생성모델', '멀티모달',
-    'rag', '임베딩', '파인튜닝', '프롬프트', '페르소나',
-    '리팩토링', '텍스트 생성', '추론', '챗봇',
+    'llm', '언어모델', '생성모델', '멀티모달',
+    'rag', '임베딩', '파인튜닝', '프롬프트',
+    '텍스트 생성', '챗봇',
 ]
 
 AGENT_KEYWORDS = [
     'autogpt', 'crewai', 'langchain', 'langgraph', 'autogen',
-    '에이전트', 'agent', '멀티에이전트', 'multi-agent', '자율', 'autonomous', '비서',
+    '멀티에이전트', 'multi-agent',
     '워크플로우', '자동화', '파이프라인', '오케스트레이션',
-    '모니터링', '스케줄', '리서치',
 ]
 
 CLASS_PATTERN = re.compile(r'(MODEL|AGENT|GENERAL)')

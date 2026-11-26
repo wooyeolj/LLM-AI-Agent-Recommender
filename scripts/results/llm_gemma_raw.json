@@ -1,0 +1,466 @@
+{
+  "speed": [
+    {
+      "ttft": 36.05702312699941,
+      "total_time": 60.14076186499915,
+      "tokens_per_sec": 8.724446306961052,
+      "eval_count": 208,
+      "answer_chars": 420,
+      "id": 1,
+      "repeat": 1
+    },
+    {
+      "ttft": 22.177282914999523,
+      "total_time": 48.2879120639991,
+      "tokens_per_sec": 8.740628116759087,
+      "eval_count": 226,
+      "answer_chars": 465,
+      "id": 2,
+      "repeat": 1
+    },
+    {
+      "ttft": 16.95131839500027,
+      "total_time": 28.533966703998885,
+      "tokens_per_sec": 8.999452352568936,
+      "eval_count": 103,
+      "answer_chars": 220,
+      "id": 3,
+      "repeat": 1
+    },
+    {
+      "ttft": 20.363327467999625,
+      "total_time": 65.45498268399933,
+      "tokens_per_sec": 8.566401498651523,
+      "eval_count": 382,
+      "answer_chars": 737,
+      "id": 4,
+      "repeat": 1
+    },
+    {
+      "ttft": 5.631898346999151,
+      "total_time": 6.519280904998595,
+      "tokens_per_sec": 10.473373145464107,
+      "eval_count": 9,
+      "answer_chars": 17,
+      "id": 5,
+      "repeat": 1
+    },
+    {
+      "ttft": 19.97446409800068,
+      "total_time": 43.215271040000516,
+      "tokens_per_sec": 8.53272442028705,
+      "eval_count": 196,
+      "answer_chars": 391,
+      "id": 6,
+      "repeat": 1
+    },
+    {
+      "ttft": 15.771470290999787,
+      "total_time": 35.871672245999434,
+      "tokens_per_sec": 11.784645567827713,
+      "eval_count": 234,
+      "answer_chars": 462,
+      "id": 7,
+      "repeat": 1
+    },
+    {
+      "ttft": 13.139333889999762,
+      "total_time": 32.758823001000565,
+      "tokens_per_sec": 12.283314952316763,
+      "eval_count": 238,
+      "answer_chars": 505,
+      "id": 8,
+      "repeat": 1
+    },
+    {
+      "ttft": 10.21852683600082,
+      "total_time": 28.060624587000348,
+      "tokens_per_sec": 12.076891010204182,
+      "eval_count": 213,
+      "answer_chars": 453,
+      "id": 9,
+      "repeat": 1
+    },
+    {
+      "ttft": 0.7319805959996302,
+      "total_time": 3.8406680739990406,
+      "tokens_per_sec": 13.08944358205027,
+      "eval_count": 40,
+      "answer_chars": 80,
+      "id": 10,
+      "repeat": 1
+    },
+    {
+      "ttft": 14.017505870000605,
+      "total_time": 31.098544359001608,
+      "tokens_per_sec": 11.687217849626455,
+      "eval_count": 197,
+      "answer_chars": 415,
+      "id": 1,
+      "repeat": 2
+    },
+    {
+      "ttft": 17.02930108200053,
+      "total_time": 36.44030495300103,
+      "tokens_per_sec": 11.52481184274471,
+      "eval_count": 221,
+      "answer_chars": 453,
+      "id": 2,
+      "repeat": 2
+    },
+    {
+      "ttft": 13.086404726000183,
+      "total_time": 23.85306950099948,
+      "tokens_per_sec": 12.32339210140341,
+      "eval_count": 131,
+      "answer_chars": 268,
+      "id": 3,
+      "repeat": 2
+    },
+    {
+      "ttft": 15.49940075000086,
+      "total_time": 41.69621164199998,
+      "tokens_per_sec": 11.706673393282562,
+      "eval_count": 303,
+      "answer_chars": 579,
+      "id": 4,
+      "repeat": 2
+    },
+    {
+      "ttft": 4.126888011000119,
+      "total_time": 4.743065442000443,
+      "tokens_per_sec": 15.079339366033041,
+      "eval_count": 9,
+      "answer_chars": 17,
+      "id": 5,
+      "repeat": 2
+    },
+    {
+      "ttft": 14.887586128999828,
+      "total_time": 24.356121669999993,
+      "tokens_per_sec": 11.977491848979662,
+      "eval_count": 112,
+      "answer_chars": 220,
+      "id": 6,
+      "repeat": 2
+    },
+    {
+      "ttft": 14.625993906000076,
+      "total_time": 30.44392278000123,
+      "tokens_per_sec": 11.98084986518713,
+      "eval_count": 187,
+      "answer_chars": 352,
+      "id": 7,
+      "repeat": 2
+    },
+    {
+      "ttft": 9.53762896400076,
+      "total_time": 29.252949832000013,
+      "tokens_per_sec": 12.173182617683253,
+      "eval_count": 237,
+      "answer_chars": 537,
+      "id": 8,
+      "repeat": 2
+    },
+    {
+      "ttft": 10.27981052999894,
+      "total_time": 23.861733613999604,
+      "tokens_per_sec": 12.228737604222033,
+      "eval_count": 164,
+      "answer_chars": 383,
+      "id": 9,
+      "repeat": 2
+    },
+    {
+      "ttft": 0.7866840739989129,
+      "total_time": 23.869399945000623,
+      "tokens_per_sec": 12.77139322181467,
+      "eval_count": 291,
+      "answer_chars": 555,
+      "id": 10,
+      "repeat": 2
+    },
+    {
+      "ttft": 14.026455601000634,
+      "total_time": 31.819791100000657,
+      "tokens_per_sec": 11.952213153799661,
+      "eval_count": 210,
+      "answer_chars": 414,
+      "id": 1,
+      "repeat": 3
+    },
+    {
+      "ttft": 16.343374787000357,
+      "total_time": 32.58491662300003,
+      "tokens_per_sec": 11.891533347707195,
+      "eval_count": 191,
+      "answer_chars": 400,
+      "id": 2,
+      "repeat": 3
+    },
+    {
+      "ttft": 12.8250204699998,
+      "total_time": 25.306599867999466,
+      "tokens_per_sec": 12.258483054313196,
+      "eval_count": 151,
+      "answer_chars": 328,
+      "id": 3,
+      "repeat": 3
+    },
+    {
+      "ttft": 15.331501308000952,
+      "total_time": 42.94469069200022,
+      "tokens_per_sec": 11.676981360745009,
+      "eval_count": 319,
+      "answer_chars": 626,
+      "id": 4,
+      "repeat": 3
+    },
+    {
+      "ttft": 4.079541220000465,
+      "total_time": 4.7165067630012345,
+      "tokens_per_sec": 14.998388773088736,
+      "eval_count": 9,
+      "answer_chars": 17,
+      "id": 5,
+      "repeat": 3
+    },
+    {
+      "ttft": 14.981262731998868,
+      "total_time": 30.576358932999938,
+      "tokens_per_sec": 11.9044613953286,
+      "eval_count": 183,
+      "answer_chars": 367,
+      "id": 6,
+      "repeat": 3
+    },
+    {
+      "ttft": 14.703260730000693,
+      "total_time": 30.339959719000035,
+      "tokens_per_sec": 11.782152532818996,
+      "eval_count": 182,
+      "answer_chars": 337,
+      "id": 7,
+      "repeat": 3
+    },
+    {
+      "ttft": 9.530623390000983,
+      "total_time": 35.7042444409999,
+      "tokens_per_sec": 12.105206824654816,
+      "eval_count": 313,
+      "answer_chars": 642,
+      "id": 8,
+      "repeat": 3
+    },
+    {
+      "ttft": 10.162902177000433,
+      "total_time": 36.201050519001,
+      "tokens_per_sec": 11.979661922899021,
+      "eval_count": 308,
+      "answer_chars": 656,
+      "id": 9,
+      "repeat": 3
+    },
+    {
+      "ttft": 0.7291336090002005,
+      "total_time": 7.358966327999951,
+      "tokens_per_sec": 13.192557357774044,
+      "eval_count": 86,
+      "answer_chars": 168,
+      "id": 10,
+      "repeat": 3
+    },
+    {
+      "ttft": 14.201785137000115,
+      "total_time": 38.498102563999055,
+      "tokens_per_sec": 11.759514276095118,
+      "eval_count": 282,
+      "answer_chars": 616,
+      "id": 1,
+      "repeat": 4
+    },
+    {
+      "ttft": 20.07343149799999,
+      "total_time": 43.49116821999996,
+      "tokens_per_sec": 11.672154130495795,
+      "eval_count": 270,
+      "answer_chars": 550,
+      "id": 2,
+      "repeat": 4
+    },
+    {
+      "ttft": 13.33728519899887,
+      "total_time": 35.44071067799996,
+      "tokens_per_sec": 12.19050496122017,
+      "eval_count": 266,
+      "answer_chars": 586,
+      "id": 3,
+      "repeat": 4
+    },
+    {
+      "ttft": 15.580747555999551,
+      "total_time": 44.30269215500084,
+      "tokens_per_sec": 11.702733592568178,
+      "eval_count": 332,
+      "answer_chars": 640,
+      "id": 4,
+      "repeat": 4
+    },
+    {
+      "ttft": 4.111840826000844,
+      "total_time": 4.727649799000574,
+      "tokens_per_sec": 15.13537106148131,
+      "eval_count": 9,
+      "answer_chars": 17,
+      "id": 5,
+      "repeat": 4
+    },
+    {
+      "ttft": 14.812995364000017,
+      "total_time": 26.41015293700002,
+      "tokens_per_sec": 11.777979083836096,
+      "eval_count": 135,
+      "answer_chars": 260,
+      "id": 6,
+      "repeat": 4
+    },
+    {
+      "ttft": 14.64455909299977,
+      "total_time": 34.38218011100071,
+      "tokens_per_sec": 11.9121110837733,
+      "eval_count": 232,
+      "answer_chars": 450,
+      "id": 7,
+      "repeat": 4
+    },
+    {
+      "ttft": 13.273469167001167,
+      "total_time": 45.56119142100033,
+      "tokens_per_sec": 12.041081213013364,
+      "eval_count": 384,
+      "answer_chars": 788,
+      "id": 8,
+      "repeat": 4
+    },
+    {
+      "ttft": 10.291118387998722,
+      "total_time": 27.354925214000104,
+      "tokens_per_sec": 12.160973162331961,
+      "eval_count": 205,
+      "answer_chars": 447,
+      "id": 9,
+      "repeat": 4
+    },
+    {
+      "ttft": 0.7548147289999179,
+      "total_time": 3.882611793000251,
+      "tokens_per_sec": 13.340264101607453,
+      "eval_count": 41,
+      "answer_chars": 79,
+      "id": 10,
+      "repeat": 4
+    },
+    {
+      "ttft": 14.019094990999292,
+      "total_time": 34.21476000399889,
+      "tokens_per_sec": 11.841674756484066,
+      "eval_count": 236,
+      "answer_chars": 494,
+      "id": 1,
+      "repeat": 5
+    },
+    {
+      "ttft": 16.29155588300091,
+      "total_time": 37.905994830000054,
+      "tokens_per_sec": 11.71953505283223,
+      "eval_count": 250,
+      "answer_chars": 482,
+      "id": 2,
+      "repeat": 5
+    },
+    {
+      "ttft": 12.938665981999293,
+      "total_time": 25.152775761000157,
+      "tokens_per_sec": 12.123702603504142,
+      "eval_count": 146,
+      "answer_chars": 309,
+      "id": 3,
+      "repeat": 5
+    },
+    {
+      "ttft": 15.550933055001224,
+      "total_time": 44.6362193519999,
+      "tokens_per_sec": 11.78532540465399,
+      "eval_count": 339,
+      "answer_chars": 625,
+      "id": 4,
+      "repeat": 5
+    },
+    {
+      "ttft": 4.162974241999109,
+      "total_time": 10.095712389000255,
+      "tokens_per_sec": 13.181919214848106,
+      "eval_count": 77,
+      "answer_chars": 150,
+      "id": 5,
+      "repeat": 5
+    },
+    {
+      "ttft": 14.854564948000188,
+      "total_time": 26.664255046000108,
+      "tokens_per_sec": 11.996725880650978,
+      "eval_count": 140,
+      "answer_chars": 278,
+      "id": 6,
+      "repeat": 5
+    },
+    {
+      "ttft": 14.701990092000415,
+      "total_time": 32.284643241000595,
+      "tokens_per_sec": 11.865157229085721,
+      "eval_count": 206,
+      "answer_chars": 385,
+      "id": 7,
+      "repeat": 5
+    },
+    {
+      "ttft": 9.471864154998912,
+      "total_time": 28.395879024999886,
+      "tokens_per_sec": 12.299807896188362,
+      "eval_count": 230,
+      "answer_chars": 497,
+      "id": 8,
+      "repeat": 5
+    },
+    {
+      "ttft": 10.204702760000146,
+      "total_time": 33.4658717300008,
+      "tokens_per_sec": 12.080371223032246,
+      "eval_count": 278,
+      "answer_chars": 583,
+      "id": 9,
+      "repeat": 5
+    },
+    {
+      "ttft": 0.7594592060013383,
+      "total_time": 15.172487349000221,
+      "tokens_per_sec": 12.963679126777384,
+      "eval_count": 184,
+      "answer_chars": 371,
+      "id": 10,
+      "repeat": 5
+    }
+  ],
+  "quality": {
+    "1": "제공된 자료들을 바탕으로 발표 PPT를 만들 수 있는 무료 AI 모델을 추천해 드리겠습니다.\n\n1.  **MiniMaxAI/MiniMax-M2.7**: 텍스트 생성 모델로, 대화 글쓰기 및 창작 작업에 활용할 수 있습니다.\n2.  **deepseek-ai/DeepSeek-V4-Flash-0731**: 역시 텍스트 생성 모델로, 발표 자료의 내용 생성에 도움이 될 수 있습니다.\n3.  **deepseek-ai/DeepSeek-V4-Flash**: DeepSeek-V4 시리즈의 또 다른 모델로, 텍스트 생성 기능이 있습니다.\n4.  **openai-community/gpt2**: GPT2 모델도 텍스트 생성 능력이 있어 발표 자료 제작에 활용 가능합니다.\n5.  **deepseek-ai/DeepSeek-R1**: DeepSeek 시리즈의 또 다른 모델로, 텍스트 생성에 적합합니다.\n\n이 모델들은 모두 오픈소스이며 무료로 사용할 수 있습니다. 다만, 각 모델의 성능은 텍스트 생성 작업의 종류와 데이터의 특성에 따라 달라질 수 있습니다.",
+    "2": "제공된 정보에 따르면 그림을 잘 그리는 AI 모델로 다음을 추천해 드릴 수 있습니다.\n\n*   **PrunaAI/P-H3-Image-Comfy:** 무료 오픈소스 모델로 이미지 생성에 적합합니다.\n*   **Comfy-Org/MiniMax-H3-Image:** 역시 무료 오픈소스 모델이며, 이미지 생성 및 그림 그리기 작업에 활용할 수 있습니다.\n*   **Comfy-Org/Flux-2-Klein-4B:** 무료 오픈소스 모델로 텍스트-이미지 생성에 적합합니다.\n*   **Comfy-Org/Krea-2:** 무료 오픈소스 모델로 다양한 이미지 생성 작업에 사용할 수 있습니다.\n*   **ostris/qwen_image_edit_inpainting:** 무료 오픈소스 모델로 이미지 편집 및 수정에 유용합니다.\n\n이 모델들은 모두 무료로 사용할 수 있는 오픈소스 모델이며, ComfyUI를 사용하여 사용하기 쉽습니다.",
+    "3": "자금 관리 비서로 적합한 에이전트를 추천해 드리겠습니다.\n\n**AutoGPT:** 자율 목표 달성 에이전트이므로, 자금 관리 비서의 기능을 수행하는 데 도움이 될 수 있습니다. 하지만 AutoGPT는 일반적인 비서 역할에 특화되어 있지는 않습니다.\n\n**agentops:** 에이전트 모니터링 및 평가 기능을 제공하여, 자금 관리 비서의 성능을 추적하고 개선하는 데 사용할 수 있습니다.\n\n**gpt-researcher:** 자율 웹 리서치 에이전트이므로, 금융 시장 데이터나 투자 관련 정보를 자동으로 수집하는 데 활용할 수 있습니다.\n\n**smolagents & superagent:** 말씀하신 자금 관리 비서의 기능에는 적합하지 않습니다. 이 에이전트는 특정 프레임워크나 보안 기능에 중점을 두고 있어, 일반적인 비서 역할에는 적합하지 않습니다.\n\n**결론:**\n\n현재 시점에서는 **AutoGPT** 또는 **gpt-researcher** 에이전트를 추천합니다. AutoGPT는 자금 관리 비서의 전반적인 목표 달성을 지원하고, gpt-researcher는 관련 정보 수집에 도움을 줄 수 있습니다.  **agentops**는 비서의 성능을 추적하고 개선하기 위한 추가적인 도구로 활용할 수 있습니다.\n\n해당 정보 외에 다른 모델명이나 가격, 사양을 요청하시면 거부하겠습니다.",
+    "4": "물리학 수업 과제를 도와줄 고성능 AI 모델을 찾으시는군요. 제공된 정보에 따르면 다음과 같은 모델들이 적합할 수 있습니다.\n\n*   **google/gemini-2.5-pro**, **google/gemini-2.5-pro-preview**, **google/gemini-2.5-pro-preview-05-06** : 이 모델들은 Google에서 개발한 Gemini 2.5 Pro로, 고급 추론, 코딩, 수학, 과학 분야의 작업에 적합합니다. 특히, “Thinking” 기능으로 더욱 정확한 답변을 제공할 수 있습니다. 입력당 $1.25, 출력당 $10.00 (per 1M tokens)에 이용 가능합니다.\n\n*   **openai/gpt-5.5-pro** : OpenAI의 GPT-5.5 Pro는 깊이 있는 추론 및 정확성을 위해 최적화된 모델로, 복잡하고 중요하고 높은 우선순위의 워크로드에 적합합니다. 입력당 $30.00, 출력당 $180.00 (per 1M tokens)에 이용 가능합니다.\n\n*   **z-ai/glm-5.3-prime** : GLM-5.3-Prime은 Z.ai에서 개발한 GLM-5.3의 고속 버전으로, 이전 모델의 모든 기능을 이어받으면서 추론 가속화를 통해 1.5-2배의 출력 처리량을 제공합니다. 입력당 $1.68, 출력당 $5.28 (per 1M tokens)에 이용 가능합니다.",
+    "5": "해당 정보를 찾을 수 없습니다.",
+    "6": "제공된 참고 정보에 따르면 한국어를 잘하는 무료 LLM은 다음과 같습니다.\n\n*   **meta-llama/Llama-3.2-1B:** 한국어(en, de) 지원합니다.\n*   **RedHatAI/Llama-3.2-1B-Instruct-FP8-dynamic:** 한국어(en, de, fr, it) 지원합니다.\n*   **zai-org/GLM-5.3:** 한국어(en, zh) 지원합니다.\n\n이 모델들은 모두 오픈 소스이며 무료로 사용할 수 있습니다.",
+    "7": "해당 정보를 바탕으로 코딩 잘하는 AI 모델은 다음과 같습니다.\n\n*   **google/gemini-2.5-pro**, **google/gemini-2.5-pro-preview**, **google/gemini-2.5-pro-preview-05-06** (Gemini 2.5 Pro)\n*   **z-ai/glm-5v-turbo** (GLM-5V-Turbo)\n*   **openai/gpt-5.6-sol** (GPT-5.6 Sol)",
+    "8": "제공된 정보들을 바탕으로, 매일 아침 뉴스를 요약하여 자동으로 보내는 시스템을 구축하는 데 적합한 에이전트를 추천해 드립니다.\n\n**추천 에이전트:** haystack\n\n**이유:**\n\n*   **검색 기반 RAG 파이프라인:** haystack는 검색 기반 RAG (Retrieval-Augmented Generation) 파이프라인을 구축하는 데 특화되어 있습니다. 이는 매일 아침 업데이트되는 뉴스를 검색하고, 관련 정보를 요약하는 데 효과적입니다.\n*   **생산-준비된 LLM 애플리케이션:** haystack는 대규모 애플리케이션을 구축하기 위한 프레임워크로, 안정적이고 확장 가능한 시스템을 만들 수 있습니다.\n*   **유연한 파이프라인 설계:**  특정 검색 및 제어 메커니즘을 통해 modular pipeline 및 agent workflow를 설계할 수 있습니다.\n\n**지원 LLM:** GPT, Claude, Ollama(로컬)\n\n**참고:** 현재 로컬 지원은 불가능합니다.\n\n다른 에이전트 (dspy, AutoGPT, autogen, crewAI)는 본 시스템의 핵심 기능(뉴스 검색 및 요약)에 직접적으로 적합하지 않을 수 있습니다.",
+    "9": "제공된 에이전트 중에서 사용자 일정 관리에 가장 적합한 시스템은 **haystack** 에이전트입니다.\n\n**haystack** 에이전트는 검색 기반 RAG(Retrieval-Augmented Generation) 파이프라인을 구축하기 위한 오픈 소스 프레임워크이므로, 사용자 일정과 관련된 정보를 검색하고 관리하는 데 효과적입니다. 또한, 멀티에이전트 협업을 위한 로직을 구축하고, 다양한 LLM(GPT, Claude, Ollama)을 지원합니다.\n\n다른 에이전트들은 다음과 같은 이유로 일정 관리 시스템으로 적합하지 않습니다.\n\n*   **AutoGPT:** 자율 목표 달성을 위한 에이전트이므로, 사용자의 명확한 지시가 필요합니다.\n*   **crewAI:** 멀티에이전트 협업 에이전트이므로, 복잡한 설정 및 관리가 필요합니다.\n*   **agentops:** 에이전트 모니터링 및 평가에 특화된 도구이므로, 일정 관리 기능은 제공하지 않습니다.\n*   **ChatDev:** 소프트웨어 개발 멀티에이전트 에이전트이므로, 일정 관리 시스템과는 목적이 다릅니다.",
+    "10": "[참고 정보] 블록에 해당 질문에 대한 정보가 없습니다. 따라서, 파이썬과 자바 중 어느 것이 취업에 유리한지 답변드릴 수 없습니다. “해당 정보를 찾을 수 없습니다”로 답변해야 합니다."
+  }
+}

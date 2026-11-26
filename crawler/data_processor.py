@@ -5,7 +5,7 @@ from app.services.vector_store import vector_store
 
 logger = logging.getLogger(__name__)
 
-# pipeline_tag → 한국어 설명 매핑 (reranker의 한국어 쿼리 매칭 보조)
+# 한국어 설명 매핑 reranker의 한국어 쿼리 매칭 보조
 PIPELINE_KO = {
     "text-generation":              "텍스트생성 언어모델 LLM 대화 글쓰기 작문 창작",
     "text-to-image":                "이미지생성 그림생성 텍스트-이미지 그림그리기 일러스트 AI그림",
@@ -72,6 +72,7 @@ class DataProcessor:
                 "tags": tag_str,
                 "created_at": item.get("createdAt", ""),
                 "collected_at": now,
+                "max_params_b": item.get("max_params_b") if item.get("max_params_b") is not None else -1.0,
             })
             clean_id = name.replace("/", "_").replace(".", "-").lower()
             ids.append(f"{source}_{clean_id}")
