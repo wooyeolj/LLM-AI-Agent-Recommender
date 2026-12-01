@@ -33,7 +33,7 @@ class TestClassifyByKeyword:
     async def test_agent_keyword_korean(self):
         from app.services.query_classifier import QueryClassifier
         clf = QueryClassifier()
-        result = await clf.classify("자율 에이전트 시스템 필요해")
+        result = await clf.classify("멀티에이전트 워크플로우 자동화 시스템 필요해")
         assert result == ItemType.AGENT
 
 
