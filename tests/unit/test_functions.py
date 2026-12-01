@@ -183,7 +183,7 @@ class TestClassifyByKeyword:
         assert str(result) == "MODEL"
 
     def test_agent_wins(self):
-        result = self.fn("에이전트 agent 자율 autonomous")
+        result = self.fn("crewai 워크플로우 자동화 파이프라인 구축해줘")
         assert str(result) == "AGENT"
 
 
